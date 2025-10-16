@@ -1,0 +1,2 @@
+ERROR ID,ERROR NAME,ERROR TEXT,ARG0
+1,EXAMPLE, Example Error Text with 1 python style argument. ARG0 is {ARG0},int32_t
